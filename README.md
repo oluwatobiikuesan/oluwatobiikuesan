@@ -1,26 +1,13 @@
 <div align="center">
 
-# Hi, I'm Oluwatobi Ikuesan 👋
-
-**Software Engineer** building scalable web, mobile and AI-powered applications.
+# WELCOME
+`My name is Oluwatobi Ikuesan`
 
 [Portfolio](https://oluwatobi-ikuesan.netlify.app) &nbsp;·&nbsp;
-[AI Demos](https://oluwatobi-ikuesan.netlify.app/ai) &nbsp;·&nbsp;
 [X](https://x.com/xdoodlekid) &nbsp;·&nbsp;
 [LinkedIn](https://linkedin.com/in/oluwatobi.ikuesan) &nbsp;·&nbsp;
 [Instagram](https://instagram.com/xdoodlekid) &nbsp;·&nbsp;
 [Email](mailto:oluwatobi.ikuesan@yahoo.com)
-
-</div>
-
-<br>
-
-### About
-
-- Currently learning **Java & Spring Boot** and going deeper into **AWS & GCP**
-- Building AI integrations — try them at [oluwatobi-ikuesan.netlify.app/ai](https://oluwatobi-ikuesan.netlify.app/ai)
-- Sharing notes on tech and AI on [X](https://x.com/xdoodlekid)
-- Ask me about **JavaScript, React, React Native, Flutter, Spring Boot or AWS**
 
 <br>
 
@@ -48,7 +35,7 @@
 
 ### GitHub Stats
 
-<p>
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=oluwatobiikuesan&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=9198a1&cache_seconds=86400" />
     <img height="180" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs?username=oluwatobiikuesan&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=59636e&cache_seconds=86400" />
@@ -58,3 +45,5 @@
     <img height="180" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=oluwatobiikuesan&hide_border=true&background=FFFFFF00&stroke=d1d9e0&ring=0969da&fire=0969da&currStreakNum=1f2328&currStreakLabel=0969da&sideNums=1f2328&sideLabels=59636e&dates=59636e" />
   </picture>
 </p>
+
+</div>

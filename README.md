@@ -5,7 +5,7 @@
 
 [Portfolio](https://oluwatobi-ikuesan.netlify.app) &nbsp;·&nbsp;
 [X](https://x.com/xdoodlekid) &nbsp;·&nbsp;
-[LinkedIn](https://linkedin.com/in/oluwatobi.ikuesan) &nbsp;·&nbsp;
+[LinkedIn](https://linkedin.com/in/oluwatobiikuesan) &nbsp;·&nbsp;
 [Instagram](https://instagram.com/xdoodlekid) &nbsp;·&nbsp;
 [Email](mailto:oluwatobi.ikuesan@yahoo.com)
 
